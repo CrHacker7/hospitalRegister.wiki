@@ -1,4 +1,4 @@
-Welcome to the hospitalRegister wiki!
+
 # Medical Reports Creation Project
 
 This project is a web application that allows doctors and nurses to create and manage medical reports for patients who have been admitted to the hospital. The application combines React with SpringBoot to create a complete solution that connects to a database to store and retrieve the reports.
