@@ -34,7 +34,3 @@ If you want to contribute to this project, follow these steps:
 7. **Create a pull request:** Create a pull request in the original repository, describing your changes and providing any additional relevant information.
 
 We are eager to receive contributions from the community and continuously improve this application to meet the needs of doctors and nurses.
-
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for more details.
